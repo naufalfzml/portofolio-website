@@ -81,7 +81,7 @@ export default function AwardsSection() {
                 <div className="col-span-6 lg:col-span-2 lg:text-right">
                   <p
                     className={`tnum font-mono text-sm ${
-                      award.prize ? "text-paper" : "text-rule-strong"
+                      award.prize ? "text-paper" : "text-paper-faint"
                     }`}
                   >
                     {award.prize ?? "—"}

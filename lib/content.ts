@@ -36,7 +36,7 @@ export const experiences: Experience[] = [
     type: "Internship",
     company: "PT Sistem Integrasi Medika",
     start: "2026.06",
-    end: "present",
+    end: "2026.09",
     highlights: [
       "Developed and maintained features for a Hospital Information System, including master data management, role-based access control, and payor/insurance configuration modules.",
       "Upgraded search endpoints across the EMR and registration modules to a V2 with full-text ranking, implemented across the Go backend and React frontend.",
@@ -48,7 +48,7 @@ export const experiences: Experience[] = [
     type: "Freelance",
     company: "CV Enzo Group",
     start: "2024.10",
-    end: "present",
+    end: "2026.11",
     highlights: [
       "Built internal ERP and KPI systems for Customer Service, Design, PPIC, Finance, Content, and HR.",
       "Owned backend business logic, validation, and system integration for cross-department workflows.",

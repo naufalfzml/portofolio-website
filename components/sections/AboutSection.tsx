@@ -49,7 +49,7 @@ export default function AboutSection() {
                   key={fact.key}
                   className="flex items-baseline justify-between gap-4 border-b border-rule py-3"
                 >
-                  <dt className="text-[10px] uppercase tracking-label text-paper-faint">
+                  <dt className="text-xs uppercase tracking-label text-paper-dim">
                     {fact.key}
                   </dt>
                   <dd className="text-right text-paper-dim">{fact.value}</dd>
@@ -62,7 +62,7 @@ export default function AboutSection() {
 
       <div className="mt-20 border-t border-rule pt-10">
         <Reveal>
-          <p className="font-mono text-[11px] uppercase tracking-label text-paper-faint">
+          <p className="font-mono text-xs uppercase tracking-label text-paper-dim">
             Education
           </p>
         </Reveal>

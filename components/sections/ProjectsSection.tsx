@@ -9,7 +9,7 @@ const featured = projects.filter((project) => project.featured)
 function NoPreview({ title }: { title: string }) {
   return (
     <div className="flex aspect-video flex-col items-center justify-center border border-dashed border-rule bg-ink-raised">
-      <p className="font-mono text-2xl uppercase tracking-display text-rule-strong lg:text-4xl">
+      <p className="font-mono text-2xl uppercase tracking-display text-paper-dim lg:text-4xl">
         {title}
       </p>
       <p className="mt-3 font-mono text-[11px] uppercase tracking-label text-paper-faint">
@@ -191,7 +191,7 @@ export default function ProjectsSection() {
                         </a>
                       )}
                       {!project.website && !project.github && (
-                        <span className="text-rule-strong">—</span>
+                        <span className="text-paper-faint">—</span>
                       )}
                     </div>
                   </td>

@@ -162,7 +162,7 @@ export default function Terminal() {
               href={line.href}
               target={line.href.startsWith("mailto:") ? undefined : "_blank"}
               rel="noopener noreferrer"
-              className="underline decoration-rule-strong underline-offset-4 transition-colors hover:text-phosphor hover:decoration-phosphor"
+              className="underline decoration-paper-faint underline-offset-4 transition-colors hover:text-phosphor hover:decoration-phosphor"
               onClick={(event) => event.stopPropagation()}
             >
               {line.text}
