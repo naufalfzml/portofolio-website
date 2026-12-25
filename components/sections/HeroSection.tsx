@@ -4,14 +4,14 @@ import Image from "next/image"
 import dynamic from "next/dynamic"
 import DecryptedText from "@/components/reactbits/DecryptedText"
 import Terminal from "@/components/Terminal"
-import { experiences, profile } from "@/lib/content"
+import { profile } from "@/lib/content"
 
 // Canvas background: no reason to ship it during server render.
 const DotGrid = dynamic(() => import("@/components/reactbits/DotGrid"), { ssr: false })
 
-const current = experiences[0]
-
 export default function HeroSection() {
+  const availability = profile.available ? "Open to work" : "Not looking right now"
+
   return (
     <section id="hero" className="relative overflow-hidden">
       <div className="pointer-events-none absolute inset-0" aria-hidden="true">
@@ -32,7 +32,7 @@ export default function HeroSection() {
         <div className="flex flex-wrap items-center justify-between gap-4 border-b border-rule pb-5">
           <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-label text-paper-dim">
             <span className="inline-block h-1.5 w-1.5 bg-phosphor" aria-hidden="true" />
-            {profile.available ? "Open to work" : "Not looking right now"}
+            {availability}
           </p>
           <p className="font-mono text-[11px] uppercase tracking-label text-paper-faint">
             {profile.location}
@@ -84,8 +84,7 @@ export default function HeroSection() {
               <dl className="flex-1 font-mono text-[12px] leading-relaxed lg:mt-6">
                 <div className="border-t border-rule py-3.5">
                   <dt className="text-[10px] uppercase tracking-label text-paper-faint">Now</dt>
-                  <dd className="mt-1.5 text-paper">{current.role}</dd>
-                  <dd className="text-paper-dim">{current.company}</dd>
+                  <dd className="mt-1.5 text-paper">{availability}</dd>
                 </div>
                 <div className="border-y border-rule py-3.5">
                   <dt className="text-[10px] uppercase tracking-label text-paper-faint">Also</dt>
